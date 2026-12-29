@@ -832,6 +832,9 @@ python convert_gguf.py ./merged model-f16.gguf f16
 python quantize.py model-f16.gguf model-q8_0.gguf Q8_0
 ```
 
+### Пример переобученной модели
+![Screenshot 1](/img/agent.jpg)
+
 ---
 
 ## Результаты тестирования
