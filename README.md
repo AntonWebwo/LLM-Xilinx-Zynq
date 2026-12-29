@@ -455,7 +455,14 @@ curl -s http://10.1.163.214:8080/health
 
 # 5. Запрос
 curl -s -X POST http://10.1.163.214:8080/v1/chat/completions -H "Content-Type: application/json" -d '{"messages":[{"role":"user","content":"Привет"}]}'
+
+# 6. Быстрый запуск сервера с GUI
+./llama-server -m /mnt/sdcard/smollm2-135m-instruct-q4_k_m.gguf -ngl 0 -t 2 -tb 2 -c 1024 --host 0.0.0.0 --port 8080 -lm mmap+mlock --ui-agent
 ```
+
+## Пример работы GUI сервера в браузере
+
+![Screenshot 1](/img/Screenshot_4.png)
 
 ## Приложение B: Полезные ссылки
 
